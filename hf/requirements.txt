@@ -1,0 +1,8 @@
+torch
+transformers>=5
+safetensors
+huggingface_hub
+scipy
+numpy
+pillow
+pyarrow
